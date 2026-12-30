@@ -1,0 +1,47 @@
+quiz:
+- q: "¿Qué tres dimensiones tiene que cumplir a la vez el desarrollo sostenible?"
+  o: ["Ambiental, social y económica", "Agua, aire y suelo", "Local, nacional y mundial", "Pasado, presente y futuro"]
+  e: "Si falla una de las tres, no es sostenible."
+  ref: "1-qué-es-el-desarrollo-sostenible"
+- q: "Una aplicación no se puede usar con lector de pantalla. ¿Qué letra de ASG toca?"
+  o: ["La S, porque perjudica a personas", "La A, porque es digital", "La G, porque es un informe", "Ninguna"]
+  e: "Truco: pregunta quién sale perjudicado."
+  ref: "2-los-aspectos-asg"
+- q: "¿Cuántos ODS y cuántas metas tiene la Agenda 2030?"
+  o: ["17 objetivos y 169 metas", "10 objetivos y 100 metas", "169 objetivos y 17 metas", "30 objetivos y 20 metas"]
+  e: "Los objetivos son amplios. Las metas se pueden comprobar."
+  ref: "3-la-agenda-2030-y-los-ods"
+- q: "¿En qué orden se razona un aspecto ASG?"
+  o: ["Aspecto, grupo de interés, riesgo, oportunidad y medida", "Medida, riesgo y aspecto", "Precio, venta y publicidad", "Informe, sello y anuncio"]
+  e: "Primero hay que saber a quién le importa y por qué."
+  ref: "4-riesgos-y-oportunidades"
+- q: "Una empresa tiene 260 personas, 6 M€ de activo y 19 M€ de ventas. No es de interés público. ¿Le obliga la Ley 11/2018?"
+  o: ["No, le falta cumplir uno de los dos importes", "Sí, por pasar de 250 personas", "Sí, a todas las empresas", "Solo si cotiza en Estados Unidos"]
+  e: "Hacen falta más de 250 personas y, además, 20 M€ de activo o 40 M€ de ventas."
+  ref: "51-a-quién-obliga-la-ley"
+- q: "¿Qué norma europea es voluntaria y está pensada para empresas pequeñas?"
+  o: ["La VSME", "La CSRD", "Los ESRS", "La Ley 11/2018"]
+  e: "Además, pone un tope a lo que un cliente grande puede exigir."
+  ref: "5-medir-y-rendir-cuentas"
+- q: "Un fondo no invierte nunca en tabaco ni en armas. ¿Qué estrategia usa?"
+  o: ["Exclusión", "Implicación", "Impacto", "Las mejores de su clase"]
+  e: "Deja fuera sectores enteros."
+  ref: "6-la-inversión-socialmente-responsable"
+parejas:
+- ["Informe Brundtland", "Definió el desarrollo sostenible en 1987"]
+- ["Acuerdo de París", "Limita el calentamiento global"]
+- ["ISO 14001", "Certifica la gestión ambiental"]
+- ["Protocolo de GEI", "Reparte las emisiones en alcances"]
+- ["Índice FTSE4Good", "Agrupa empresas con criterios ASG"]
+- ["ODS 17", "Alianzas"]
+caza:
+  titulo: "Este mensaje de una empresa tiene tres errores"
+  lineas:
+  - ["Hola, equipo:"]
+  - ["Este año preparamos nuestro primer informe ASG."]
+  - ["ASG significa ambiental, social y gasto.", "La G es de gobernanza: cómo se decide y se controla."]
+  - ["Hablaremos con la clientela y con la plantilla."]
+  - ["La Agenda 2030 tiene 8 objetivos.", "Tiene 17. Los ocho eran los Objetivos del Milenio, anteriores a 2015."]
+  - ["Mediremos la huella con el Protocolo de GEI."]
+  - ["Somos 24 personas y la Ley 11/2018 nos obliga.", "Obliga a sociedades de más de 250 personas que cumplen otras condiciones."]
+  - ["Aun así, informar nos ayudará con los clientes grandes."]

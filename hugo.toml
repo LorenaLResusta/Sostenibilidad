@@ -1,0 +1,65 @@
+# Sitio Hugo de los apuntes de Sostenibilidad aplicada al sistema productivo (1708) · 2.º DAM, DAW y ASIR
+# En GitHub Pages la Action sobrescribe baseURL con la URL real del sitio.
+baseURL = "https://lorenalresusta.github.io/Sostenibilidad/"
+locale = "es-es"
+title = "Sostenibilidad aplicada al sistema productivo · 2.º DAM, DAW y ASIR"
+theme = "hugo-book"
+copyright = "Apuntes del módulo 1708 Sostenibilidad aplicada al sistema productivo · Curso 2026/27"
+
+defaultContentLanguage = "es"
+
+[languages]
+  [languages.es]
+    label = "Castellano"
+    weight = 1
+    contentDir = "content.es"
+
+[params]
+  BookSection = '/'
+  BookToC = true
+  BookSearch = true
+  BookTheme = 'auto'
+  BookComments = false
+  BookPortableLinks = 'warning'
+  BookDateFormat = '02/01/2006'
+
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = true
+  [markup.highlight]
+    style = "github"
+    noClasses = true
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 3
+
+[menu]
+  [[menu.after]]
+    name = "Objetivos de Desarrollo Sostenible"
+    url = "https://www.un.org/sustainabledevelopment/es/"
+    weight = 10
+  [[menu.after]]
+    name = "Huella de carbono (MITECO)"
+    url = "https://www.miteco.gob.es/es/cambio-climatico/temas/mitigacion-politicas-y-medidas/calculadoras.html"
+    weight = 20
+  [[menu.after]]
+    name = "Electricidad en directo (REE)"
+    url = "https://www.ree.es/es/datos/generacion"
+    weight = 30
+
+# Versiones en texto plano para leer sin HTML: llms.txt (mapa del sitio) e index.txt en cada página
+[outputFormats.llms]
+  mediaType = "text/plain"
+  baseName = "llms"
+  isPlainText = true
+  notAlternative = true
+[outputFormats.texto]
+  mediaType = "text/plain"
+  baseName = "index"
+  isPlainText = true
+  notAlternative = true
+
+[outputs]
+  home = ["html", "rss", "llms", "texto"]
+  section = ["html", "rss", "texto"]
+  page = ["html", "texto"]

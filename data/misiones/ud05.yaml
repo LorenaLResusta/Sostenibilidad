@@ -1,0 +1,47 @@
+quiz:
+- q: "¿Cómo se calcula una emisión?"
+  o: ["Dato de actividad por factor de emisión", "Precio por cantidad", "Vatios entre horas", "Peso por distancia"]
+  e: "Por ejemplo, kWh por kg de CO₂e de cada kWh."
+  ref: "2-medir-la-huella-de-carbono"
+- q: "La furgoneta de la empresa quema gasóleo. ¿Qué alcance es?"
+  o: ["Alcance 1", "Alcance 2", "Alcance 3", "No cuenta"]
+  e: "Se quema en un vehículo propio."
+  ref: "21-los-tres-alcances"
+- q: "Una sala gasta 9000 kWh y sus equipos informáticos 6000. ¿Cuál es el PUE?"
+  o: ["1,5", "0,67", "3000", "15"]
+  e: "9000 / 6000 = 1,5."
+  ref: "31-el-pue"
+- q: "¿Qué parte del SCI NO cambia con electricidad más limpia?"
+  o: ["La M, de la fabricación del equipo", "La I, de la intensidad", "El producto E × I", "Todas cambian"]
+  e: "El equipo ya está fabricado."
+  ref: "4-reducir-con-el-software"
+- q: "¿Cuándo conviene lanzar una copia que puede esperar?"
+  o: ["A mediodía, con mucha energía solar", "Al anochecer", "Da igual", "Cuando el servidor esté lleno"]
+  e: "La electricidad es más limpia cuando hay más renovable."
+  ref: "41-elegir-el-momento"
+- q: "Un portátil retirado funciona y lo quiere una asociación. ¿Qué es?"
+  o: ["Un aparato usado que se puede donar, con los datos borrados", "Un RAEE obligatorio", "Un residuo peligroso", "Basura normal"]
+  e: "Es residuo cuando nadie lo va a usar."
+  ref: "5-retirar-equipos-bien"
+- q: "¿Por qué `shred` no basta en un SSD?"
+  o: ["Porque el disco reparte las escrituras y pueden quedar copias", "Porque es muy caro", "Porque solo borra texto", "Porque necesita Internet"]
+  e: "Usa la orden de borrado del propio disco."
+  ref: "51-borrar-de-verdad"
+parejas:
+- ["Alcance 1", "Caldera y vehículos propios"]
+- ["Alcance 2", "Electricidad comprada"]
+- ["Alcance 3", "Proveedores, viajes y clientela"]
+- ["PUE", "Eficiencia de la sala de servidores"]
+- ["RAEE", "Residuo electrónico"]
+- ["`nvme format`", "Borrado de un SSD NVMe"]
+caza:
+  titulo: "Esta hoja de huella tiene tres errores"
+  lineas:
+  - ["Año de los datos: 2025"]
+  - ["Alcance 1 · Furgoneta: 1450 litros de gasóleo"]
+  - ["Alcance 1 · Electricidad: 38 400 kWh", "La electricidad comprada es alcance 2."]
+  - ["Factor de la electricidad: 0,258 kg CO₂e/kWh"]
+  - ["Emisiones: 38 400 / 0,258 = 148 837 kg", "Se multiplica: 38 400 × 0,258 = 9907 kg."]
+  - ["Alcance 3 · Portátiles comprados: 6"]
+  - ["Factores: los de 2019, que ya los teníamos", "Los factores cambian cada año. Usa los del año de los datos."]
+  - ["Fuente: facturas de la comercializadora"]

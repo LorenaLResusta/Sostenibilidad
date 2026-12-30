@@ -1,0 +1,7 @@
+fuente,unidad,kgco2e_por_unidad,origen
+Electricidad,kWh,0.258,"MITECO, guía de huella de carbono (mayo de 2026): comercializadora sin garantía de origen, año 2025"
+Gas natural,kWh,0.182,"MITECO, guía de huella de carbono (mayo de 2026), año 2025"
+Gasolina,litros,2.249,"MITECO, guía de huella de carbono (mayo de 2026): E5 en turismos, año 2025"
+Gasoleo,litros,2.505,"MITECO, guía de huella de carbono (mayo de 2026): B7 en furgonetas, año 2025"
+Portatil nuevo,unidades,215,"75 % de los 286 kg de un portátil medio (Universidad de Michigan)"
+Servidor nuevo,unidades,1200,"Valor de ejemplo: busca la ficha de huella del fabricante"

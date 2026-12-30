@@ -1,0 +1,545 @@
+{
+ "teoria": {
+  "ud01-sostenibilidad-asg/ud01-teoria#1": {
+   "t": "Qué es el desarrollo sostenible",
+   "a": "1-qué-es-el-desarrollo-sostenible",
+   "p": "ud01-sostenibilidad-asg/ud01-teoria",
+   "n": "1"
+  },
+  "ud01-sostenibilidad-asg/ud01-teoria#2": {
+   "t": "Los aspectos ASG",
+   "a": "2-los-aspectos-asg",
+   "p": "ud01-sostenibilidad-asg/ud01-teoria",
+   "n": "2"
+  },
+  "ud01-sostenibilidad-asg/ud01-teoria#3": {
+   "t": "La Agenda 2030 y los ODS",
+   "a": "3-la-agenda-2030-y-los-ods",
+   "p": "ud01-sostenibilidad-asg/ud01-teoria",
+   "n": "3"
+  },
+  "ud01-sostenibilidad-asg/ud01-teoria#4": {
+   "t": "Riesgos y oportunidades",
+   "a": "4-riesgos-y-oportunidades",
+   "p": "ud01-sostenibilidad-asg/ud01-teoria",
+   "n": "4"
+  },
+  "ud01-sostenibilidad-asg/ud01-teoria#5": {
+   "t": "Medir y rendir cuentas",
+   "a": "5-medir-y-rendir-cuentas",
+   "p": "ud01-sostenibilidad-asg/ud01-teoria",
+   "n": "5"
+  },
+  "ud01-sostenibilidad-asg/ud01-teoria#6": {
+   "t": "La inversión socialmente responsable",
+   "a": "6-la-inversión-socialmente-responsable",
+   "p": "ud01-sostenibilidad-asg/ud01-teoria",
+   "n": "6"
+  },
+  "ud02-retos/ud02-teoria#1": {
+   "t": "Los retos ambientales",
+   "a": "1-los-retos-ambientales",
+   "p": "ud02-retos/ud02-teoria",
+   "n": "1"
+  },
+  "ud02-retos/ud02-teoria#2": {
+   "t": "Los retos sociales",
+   "a": "2-los-retos-sociales",
+   "p": "ud02-retos/ud02-teoria",
+   "n": "2"
+  },
+  "ud02-retos/ud02-teoria#3": {
+   "t": "Qué parte es cosa nuestra",
+   "a": "3-qué-parte-es-cosa-nuestra",
+   "p": "ud02-retos/ud02-teoria",
+   "n": "3"
+  },
+  "ud02-retos/ud02-teoria#4": {
+   "t": "Del impacto a las personas",
+   "a": "4-del-impacto-a-las-personas",
+   "p": "ud02-retos/ud02-teoria",
+   "n": "4"
+  },
+  "ud02-retos/ud02-teoria#5": {
+   "t": "Medidas: primero evitar",
+   "a": "5-medidas-primero-evitar",
+   "p": "ud02-retos/ud02-teoria",
+   "n": "5"
+  },
+  "ud02-retos/ud02-teoria#6": {
+   "t": "Alianzas: nadie puede solo",
+   "a": "6-alianzas-nadie-puede-solo",
+   "p": "ud02-retos/ud02-teoria",
+   "n": "6"
+  },
+  "ud03-profesion/ud03-teoria#1": {
+   "t": "Los ODS de quien trabaja en informática",
+   "a": "1-los-ods-de-quien-trabaja-en-informática",
+   "p": "ud03-profesion/ud03-teoria",
+   "n": "1"
+  },
+  "ud03-profesion/ud03-teoria#2": {
+   "t": "Riesgos y oportunidades",
+   "a": "2-riesgos-y-oportunidades",
+   "p": "ud03-profesion/ud03-teoria",
+   "n": "2"
+  },
+  "ud03-profesion/ud03-teoria#3": {
+   "t": "Lo que sí cambia las cosas",
+   "a": "3-lo-que-sí-cambia-las-cosas",
+   "p": "ud03-profesion/ud03-teoria",
+   "n": "3"
+  },
+  "ud03-profesion/ud03-teoria#4": {
+   "t": "De la intención al hábito",
+   "a": "4-de-la-intención-al-hábito",
+   "p": "ud03-profesion/ud03-teoria",
+   "n": "4"
+  },
+  "ud04-economia-circular/ud04-teoria#1": {
+   "t": "El modelo actual: usar y tirar",
+   "a": "1-el-modelo-actual-usar-y-tirar",
+   "p": "ud04-economia-circular/ud04-teoria",
+   "n": "1"
+  },
+  "ud04-economia-circular/ud04-teoria#2": {
+   "t": "Economía verde y economía circular",
+   "a": "2-economía-verde-y-economía-circular",
+   "p": "ud04-economia-circular/ud04-teoria",
+   "n": "2"
+  },
+  "ud04-economia-circular/ud04-teoria#3": {
+   "t": "Por qué compensa",
+   "a": "3-por-qué-compensa",
+   "p": "ud04-economia-circular/ud04-teoria",
+   "n": "3"
+  },
+  "ud04-economia-circular/ud04-teoria#4": {
+   "t": "El ciclo de vida de un producto",
+   "a": "4-el-ciclo-de-vida-de-un-producto",
+   "p": "ud04-economia-circular/ud04-teoria",
+   "n": "4"
+  },
+  "ud04-economia-circular/ud04-teoria#5": {
+   "t": "Ecodiseño de productos",
+   "a": "5-ecodiseño-de-productos",
+   "p": "ud04-economia-circular/ud04-teoria",
+   "n": "5"
+  },
+  "ud04-economia-circular/ud04-teoria#6": {
+   "t": "Ecodiseño de software",
+   "a": "6-ecodiseño-de-software",
+   "p": "ud04-economia-circular/ud04-teoria",
+   "n": "6"
+  },
+  "ud04-economia-circular/ud04-teoria#7": {
+   "t": "Leer un proceso de producción",
+   "a": "7-leer-un-proceso-de-producción",
+   "p": "ud04-economia-circular/ud04-teoria",
+   "n": "7"
+  },
+  "ud05-actividad-sostenible/ud05-teoria#1": {
+   "t": "De la teoría a tu taller",
+   "a": "1-de-la-teoría-a-tu-taller",
+   "p": "ud05-actividad-sostenible/ud05-teoria",
+   "n": "1"
+  },
+  "ud05-actividad-sostenible/ud05-teoria#2": {
+   "t": "Medir: la huella de carbono",
+   "a": "2-medir-la-huella-de-carbono",
+   "p": "ud05-actividad-sostenible/ud05-teoria",
+   "n": "2"
+  },
+  "ud05-actividad-sostenible/ud05-teoria#3": {
+   "t": "Reducir en la sala de servidores",
+   "a": "3-reducir-en-la-sala-de-servidores",
+   "p": "ud05-actividad-sostenible/ud05-teoria",
+   "n": "3"
+  },
+  "ud05-actividad-sostenible/ud05-teoria#4": {
+   "t": "Reducir con el software",
+   "a": "4-reducir-con-el-software",
+   "p": "ud05-actividad-sostenible/ud05-teoria",
+   "n": "4"
+  },
+  "ud05-actividad-sostenible/ud05-teoria#5": {
+   "t": "Retirar equipos bien",
+   "a": "5-retirar-equipos-bien",
+   "p": "ud05-actividad-sostenible/ud05-teoria",
+   "n": "5"
+  },
+  "ud05-actividad-sostenible/ud05-teoria#6": {
+   "t": "La normativa ambiental",
+   "a": "6-la-normativa-ambiental",
+   "p": "ud05-actividad-sostenible/ud05-teoria",
+   "n": "6"
+  },
+  "ud06-plan-sostenibilidad/ud06-teoria#1": {
+   "t": "El camino completo",
+   "a": "1-el-camino-completo",
+   "p": "ud06-plan-sostenibilidad/ud06-teoria",
+   "n": "1"
+  },
+  "ud06-plan-sostenibilidad/ud06-teoria#2": {
+   "t": "Grupos de interés",
+   "a": "2-grupos-de-interés",
+   "p": "ud06-plan-sostenibilidad/ud06-teoria",
+   "n": "2"
+  },
+  "ud06-plan-sostenibilidad/ud06-teoria#3": {
+   "t": "Temas materiales",
+   "a": "3-temas-materiales",
+   "p": "ud06-plan-sostenibilidad/ud06-teoria",
+   "n": "3"
+  },
+  "ud06-plan-sostenibilidad/ud06-teoria#4": {
+   "t": "Acciones con responsable",
+   "a": "4-acciones-con-responsable",
+   "p": "ud06-plan-sostenibilidad/ud06-teoria",
+   "n": "4"
+  },
+  "ud06-plan-sostenibilidad/ud06-teoria#5": {
+   "t": "Indicadores que se puedan comprobar",
+   "a": "5-indicadores-que-se-puedan-comprobar",
+   "p": "ud06-plan-sostenibilidad/ud06-teoria",
+   "n": "5"
+  },
+  "ud06-plan-sostenibilidad/ud06-teoria#6": {
+   "t": "El informe",
+   "a": "6-el-informe",
+   "p": "ud06-plan-sostenibilidad/ud06-teoria",
+   "n": "6"
+  }
+ },
+ "practicas": {
+  "1.1": {
+   "t": "Detectives ASG",
+   "a": "práctica-11--detectives-asg",
+   "p": "ud01-sostenibilidad-asg/ud01-practicas"
+  },
+  "1.2": {
+   "t": "¿Cómo va la Agenda 2030?",
+   "a": "práctica-12--cómo-va-la-agenda-2030",
+   "p": "ud01-sostenibilidad-asg/ud01-practicas"
+  },
+  "1.3": {
+   "t": "¿A quién obliga la ley?",
+   "a": "práctica-13--a-quién-obliga-la-ley",
+   "p": "ud01-sostenibilidad-asg/ud01-practicas"
+  },
+  "1.P": {
+   "t": "La ficha de Marjal Digital",
+   "a": "tarea-del-proyecto--la-ficha-de-marjal-digital",
+   "p": "ud01-sostenibilidad-asg/ud01-practicas"
+  },
+  "2.1": {
+   "t": "La mochila invisible de un móvil",
+   "a": "práctica-21--la-mochila-invisible-de-un-móvil",
+   "p": "ud02-retos/ud02-practicas"
+  },
+  "2.2": {
+   "t": "Los números de la basura electrónica",
+   "a": "práctica-22--los-números-de-la-basura-electrónica",
+   "p": "ud02-retos/ud02-practicas"
+  },
+  "2.P": {
+   "t": "Los retos de Marjal Digital",
+   "a": "tarea-del-proyecto--los-retos-de-marjal-digital",
+   "p": "ud02-retos/ud02-practicas"
+  },
+  "3.1": {
+   "t": "Los ODS de mi oficio",
+   "a": "práctica-31--los-ods-de-mi-oficio",
+   "p": "ud03-profesion/ud03-practicas"
+  },
+  "3.2": {
+   "t": "Matriz de riesgos y oportunidades",
+   "a": "práctica-32--matriz-de-riesgos-y-oportunidades",
+   "p": "ud03-profesion/ud03-practicas"
+  },
+  "3.3": {
+   "t": "Mi puesto de trabajo, medido",
+   "a": "práctica-33--mi-puesto-de-trabajo-medido",
+   "p": "ud03-profesion/ud03-practicas"
+  },
+  "3.P": {
+   "t": "Los ODS de Marjal Digital",
+   "a": "tarea-del-proyecto--los-ods-de-marjal-digital",
+   "p": "ud03-profesion/ud03-practicas"
+  },
+  "4.1": {
+   "t": "Autopsia de un equipo",
+   "a": "práctica-41--autopsia-de-un-equipo",
+   "p": "ud04-economia-circular/ud04-practicas"
+  },
+  "4.2": {
+   "t": "¿Lo cambio o lo alargo?",
+   "a": "práctica-42--lo-cambio-o-lo-alargo",
+   "p": "ud04-economia-circular/ud04-practicas"
+  },
+  "4.3": {
+   "t": "Adelgaza una web",
+   "a": "práctica-43--adelgaza-una-web",
+   "p": "ud04-economia-circular/ud04-practicas"
+  },
+  "4.P": {
+   "t": "Un servicio circular",
+   "a": "tarea-del-proyecto--un-servicio-circular",
+   "p": "ud04-economia-circular/ud04-practicas"
+  },
+  "5.1": {
+   "t": "La huella de una empresa",
+   "a": "práctica-51--la-huella-de-una-empresa",
+   "p": "ud05-actividad-sostenible/ud05-practicas"
+  },
+  "5.2": {
+   "t": "Código que gasta menos",
+   "a": "práctica-52--código-que-gasta-menos",
+   "p": "ud05-actividad-sostenible/ud05-practicas"
+  },
+  "5.3": {
+   "t": "Jubilar equipos sin dejar rastro",
+   "a": "práctica-53--jubilar-equipos-sin-dejar-rastro",
+   "p": "ud05-actividad-sostenible/ud05-practicas"
+  },
+  "5.P": {
+   "t": "Plan de reducción",
+   "a": "tarea-del-proyecto--plan-de-reducción",
+   "p": "ud05-actividad-sostenible/ud05-practicas"
+  },
+  "6.1": {
+   "t": "¿Qué importa de verdad?",
+   "a": "práctica-61--qué-importa-de-verdad",
+   "p": "ud06-plan-sostenibilidad/ud06-practicas"
+  },
+  "6.2": {
+   "t": "A la caza del lavado verde",
+   "a": "práctica-62--a-la-caza-del-lavado-verde",
+   "p": "ud06-plan-sostenibilidad/ud06-practicas"
+  },
+  "6.3": {
+   "t": "Del tema al indicador",
+   "a": "práctica-63--del-tema-al-indicador",
+   "p": "ud06-plan-sostenibilidad/ud06-practicas"
+  },
+  "6.P": {
+   "t": "El informe final",
+   "a": "tarea-del-proyecto--el-informe-final",
+   "p": "ud06-plan-sostenibilidad/ud06-practicas"
+  }
+ },
+ "pra2teo": {
+  "1.1": [
+   "ud01-sostenibilidad-asg/ud01-teoria#1",
+   "ud01-sostenibilidad-asg/ud01-teoria#2"
+  ],
+  "1.2": [
+   "ud01-sostenibilidad-asg/ud01-teoria#3"
+  ],
+  "1.3": [
+   "ud01-sostenibilidad-asg/ud01-teoria#4",
+   "ud01-sostenibilidad-asg/ud01-teoria#5",
+   "ud01-sostenibilidad-asg/ud01-teoria#6"
+  ],
+  "1.P": [
+   "ud01-sostenibilidad-asg/ud01-teoria#2",
+   "ud01-sostenibilidad-asg/ud01-teoria#4"
+  ],
+  "2.1": [
+   "ud02-retos/ud02-teoria#1",
+   "ud02-retos/ud02-teoria#2",
+   "ud02-retos/ud02-teoria#4"
+  ],
+  "2.2": [
+   "ud02-retos/ud02-teoria#3"
+  ],
+  "2.P": [
+   "ud02-retos/ud02-teoria#4",
+   "ud02-retos/ud02-teoria#5",
+   "ud02-retos/ud02-teoria#6"
+  ],
+  "3.1": [
+   "ud03-profesion/ud03-teoria#1"
+  ],
+  "3.2": [
+   "ud03-profesion/ud03-teoria#2"
+  ],
+  "3.3": [
+   "ud03-profesion/ud03-teoria#3",
+   "ud03-profesion/ud03-teoria#4"
+  ],
+  "3.P": [
+   "ud03-profesion/ud03-teoria#1",
+   "ud03-profesion/ud03-teoria#2",
+   "ud03-profesion/ud03-teoria#4"
+  ],
+  "4.1": [
+   "ud04-economia-circular/ud04-teoria#1",
+   "ud04-economia-circular/ud04-teoria#2",
+   "ud04-economia-circular/ud04-teoria#3",
+   "ud04-economia-circular/ud04-teoria#7"
+  ],
+  "4.2": [
+   "ud04-economia-circular/ud04-teoria#4"
+  ],
+  "4.3": [
+   "ud04-economia-circular/ud04-teoria#6"
+  ],
+  "4.P": [
+   "ud04-economia-circular/ud04-teoria#2",
+   "ud04-economia-circular/ud04-teoria#5"
+  ],
+  "5.1": [
+   "ud05-actividad-sostenible/ud05-teoria#2",
+   "ud05-actividad-sostenible/ud05-teoria#3"
+  ],
+  "5.2": [
+   "ud05-actividad-sostenible/ud05-teoria#4"
+  ],
+  "5.3": [
+   "ud05-actividad-sostenible/ud05-teoria#1",
+   "ud05-actividad-sostenible/ud05-teoria#5",
+   "ud05-actividad-sostenible/ud05-teoria#6"
+  ],
+  "5.P": [
+   "ud05-actividad-sostenible/ud05-teoria#2",
+   "ud05-actividad-sostenible/ud05-teoria#3",
+   "ud05-actividad-sostenible/ud05-teoria#6"
+  ],
+  "6.1": [
+   "ud06-plan-sostenibilidad/ud06-teoria#2",
+   "ud06-plan-sostenibilidad/ud06-teoria#3"
+  ],
+  "6.2": [
+   "ud06-plan-sostenibilidad/ud06-teoria#5",
+   "ud06-plan-sostenibilidad/ud06-teoria#6"
+  ],
+  "6.3": [
+   "ud06-plan-sostenibilidad/ud06-teoria#4",
+   "ud06-plan-sostenibilidad/ud06-teoria#5"
+  ],
+  "6.P": [
+   "ud06-plan-sostenibilidad/ud06-teoria#1",
+   "ud06-plan-sostenibilidad/ud06-teoria#6"
+  ]
+ },
+ "teo2pra": {
+  "ud01-sostenibilidad-asg/ud01-teoria#1": [
+   "1.1"
+  ],
+  "ud01-sostenibilidad-asg/ud01-teoria#2": [
+   "1.1",
+   "1.P"
+  ],
+  "ud01-sostenibilidad-asg/ud01-teoria#3": [
+   "1.2"
+  ],
+  "ud01-sostenibilidad-asg/ud01-teoria#4": [
+   "1.3",
+   "1.P"
+  ],
+  "ud01-sostenibilidad-asg/ud01-teoria#5": [
+   "1.3"
+  ],
+  "ud01-sostenibilidad-asg/ud01-teoria#6": [
+   "1.3"
+  ],
+  "ud02-retos/ud02-teoria#1": [
+   "2.1"
+  ],
+  "ud02-retos/ud02-teoria#2": [
+   "2.1"
+  ],
+  "ud02-retos/ud02-teoria#4": [
+   "2.1",
+   "2.P"
+  ],
+  "ud02-retos/ud02-teoria#3": [
+   "2.2"
+  ],
+  "ud02-retos/ud02-teoria#5": [
+   "2.P"
+  ],
+  "ud02-retos/ud02-teoria#6": [
+   "2.P"
+  ],
+  "ud03-profesion/ud03-teoria#1": [
+   "3.1",
+   "3.P"
+  ],
+  "ud03-profesion/ud03-teoria#2": [
+   "3.2",
+   "3.P"
+  ],
+  "ud03-profesion/ud03-teoria#3": [
+   "3.3"
+  ],
+  "ud03-profesion/ud03-teoria#4": [
+   "3.3",
+   "3.P"
+  ],
+  "ud04-economia-circular/ud04-teoria#1": [
+   "4.1"
+  ],
+  "ud04-economia-circular/ud04-teoria#2": [
+   "4.1",
+   "4.P"
+  ],
+  "ud04-economia-circular/ud04-teoria#3": [
+   "4.1"
+  ],
+  "ud04-economia-circular/ud04-teoria#7": [
+   "4.1"
+  ],
+  "ud04-economia-circular/ud04-teoria#4": [
+   "4.2"
+  ],
+  "ud04-economia-circular/ud04-teoria#6": [
+   "4.3"
+  ],
+  "ud04-economia-circular/ud04-teoria#5": [
+   "4.P"
+  ],
+  "ud05-actividad-sostenible/ud05-teoria#2": [
+   "5.1",
+   "5.P"
+  ],
+  "ud05-actividad-sostenible/ud05-teoria#3": [
+   "5.1",
+   "5.P"
+  ],
+  "ud05-actividad-sostenible/ud05-teoria#4": [
+   "5.2"
+  ],
+  "ud05-actividad-sostenible/ud05-teoria#1": [
+   "5.3"
+  ],
+  "ud05-actividad-sostenible/ud05-teoria#5": [
+   "5.3"
+  ],
+  "ud05-actividad-sostenible/ud05-teoria#6": [
+   "5.3",
+   "5.P"
+  ],
+  "ud06-plan-sostenibilidad/ud06-teoria#2": [
+   "6.1"
+  ],
+  "ud06-plan-sostenibilidad/ud06-teoria#3": [
+   "6.1"
+  ],
+  "ud06-plan-sostenibilidad/ud06-teoria#5": [
+   "6.2",
+   "6.3"
+  ],
+  "ud06-plan-sostenibilidad/ud06-teoria#6": [
+   "6.2",
+   "6.P"
+  ],
+  "ud06-plan-sostenibilidad/ud06-teoria#4": [
+   "6.3"
+  ],
+  "ud06-plan-sostenibilidad/ud06-teoria#1": [
+   "6.P"
+  ]
+ }
+}

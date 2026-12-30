@@ -1,0 +1,207 @@
+{
+ "sostenibilidad": {
+  "t": "Sostenibilidad",
+  "d": "Cubrir las necesidades de hoy sin comprometer las de las generaciones futuras, cuidando a la vez lo ambiental, lo social y lo económico.",
+  "s": "ud01-sostenibilidad-asg/ud01-teoria#1"
+ },
+ "asg": {
+  "t": "ASG",
+  "d": "Aspectos ambientales, sociales y de gobernanza con los que se repasa la sostenibilidad de una organización. En inglés, ESG.",
+  "s": "ud01-sostenibilidad-asg/ud01-teoria#2"
+ },
+ "gobernanza": {
+  "t": "Gobernanza",
+  "d": "Cómo se toman, se controlan y se explican las decisiones de una organización.",
+  "s": "ud01-sostenibilidad-asg/ud01-teoria#2"
+ },
+ "ods": {
+  "t": "ODS",
+  "d": "Objetivos de Desarrollo Sostenible: los 17 objetivos de la Agenda 2030 de Naciones Unidas.",
+  "s": "ud01-sostenibilidad-asg/ud01-teoria#3"
+ },
+ "agenda2030": {
+  "t": "Agenda 2030",
+  "d": "Plan aprobado en 2015 por los países de Naciones Unidas, con 17 objetivos y 169 metas.",
+  "s": "ud01-sostenibilidad-asg/ud01-teoria#3"
+ },
+ "brundtland": {
+  "t": "Informe Brundtland",
+  "d": "Informe de la ONU de 1987, «Nuestro futuro común», que definió el desarrollo sostenible.",
+  "s": "ud01-sostenibilidad-asg/ud01-teoria#1"
+ },
+ "paris": {
+  "t": "Acuerdo de París",
+  "d": "Tratado de 2015 para mantener el calentamiento muy por debajo de 2 °C e intentar no superar 1,5 °C.",
+  "s": "ud01-sostenibilidad-asg/ud01-teoria#1"
+ },
+ "gruposinteres": {
+  "t": "Grupos de interés",
+  "d": "Personas y organizaciones que afectan a la empresa o a las que la empresa afecta: clientela, plantilla, vecindario, bancos…",
+  "s": "ud06-plan-sostenibilidad/ud06-teoria#2"
+ },
+ "gri": {
+  "t": "GRI",
+  "d": "Estándares internacionales, de uso voluntario, para informar del impacto de una organización en el entorno y en las personas.",
+  "s": "ud01-sostenibilidad-asg/ud01-teoria#5"
+ },
+ "esrs": {
+  "t": "ESRS",
+  "d": "Normas europeas de información sobre sostenibilidad que usan las empresas obligadas por la directiva CSRD. En español, NEIS.",
+  "s": "ud01-sostenibilidad-asg/ud01-teoria#5"
+ },
+ "vsme": {
+  "t": "VSME",
+  "d": "Norma europea voluntaria y simplificada para que las empresas pequeñas y medianas informen sobre sostenibilidad.",
+  "s": "ud01-sostenibilidad-asg/ud01-teoria#5"
+ },
+ "ghg": {
+  "t": "Protocolo de GEI",
+  "d": "Método internacional para calcular la huella de carbono, que reparte las emisiones en tres alcances. En inglés, GHG Protocol.",
+  "s": "ud01-sostenibilidad-asg/ud01-teoria#5"
+ },
+ "csrd": {
+  "t": "CSRD",
+  "d": "Directiva europea que obliga a las grandes empresas a publicar información sobre sostenibilidad. Desde 2026 se limita a las de más de 1000 personas y 450 M€ de ventas.",
+  "s": "ud01-sostenibilidad-asg/ud01-teoria#5"
+ },
+ "isr": {
+  "t": "Inversión socialmente responsable",
+  "d": "Inversión que tiene en cuenta los aspectos ambientales, sociales y de gobernanza, además de la rentabilidad.",
+  "s": "ud01-sostenibilidad-asg/ud01-teoria#6"
+ },
+ "impacto": {
+  "t": "Impacto",
+  "d": "Cambio, bueno o malo, que una actividad provoca en el entorno o en las personas.",
+  "s": "ud02-retos/ud02-teoria#4"
+ },
+ "limites": {
+  "t": "Límites planetarios",
+  "d": "Nueve procesos de la Tierra con una zona segura para la humanidad. En 2025 se habían superado siete.",
+  "s": "ud02-retos/ud02-teoria#1"
+ },
+ "gei": {
+  "t": "Gases de efecto invernadero",
+  "d": "Gases que retienen el calor en la atmósfera, como el dióxido de carbono y el metano.",
+  "s": "ud02-retos/ud02-teoria#1"
+ },
+ "co2e": {
+  "t": "CO₂ equivalente",
+  "d": "Unidad que permite sumar gases distintos según cuánto calientan comparados con el CO₂.",
+  "s": "ud02-retos/ud02-teoria#1"
+ },
+ "brecha": {
+  "t": "Brecha digital",
+  "d": "Desigualdad entre quienes tienen acceso, equipos y formación digital y quienes no.",
+  "s": "ud02-retos/ud02-teoria#2"
+ },
+ "rebote": {
+  "t": "Efecto rebote",
+  "d": "Algo gasta menos por uso, pero se usa tanto más que el consumo total sube.",
+  "s": "ud02-retos/ud02-teoria#3"
+ },
+ "jerarquia": {
+  "t": "Jerarquía de mitigación",
+  "d": "Orden para actuar: evitar, reducir, sustituir y, al final, compensar.",
+  "s": "ud02-retos/ud02-teoria#5"
+ },
+ "compensacion": {
+  "t": "Compensación",
+  "d": "Pagar un proyecto que absorbe o evita emisiones en otro sitio. Es lo último, después de reducir.",
+  "s": "ud02-retos/ud02-teoria#5"
+ },
+ "accesibilidad": {
+  "t": "Accesibilidad",
+  "d": "Que cualquier persona pueda usar un producto o servicio, también si tiene una discapacidad.",
+  "s": "ud03-profesion/ud03-teoria#1"
+ },
+ "matrizriesgos": {
+  "t": "Matriz de riesgos",
+  "d": "Tabla que multiplica probabilidad por efecto para decidir qué riesgo se atiende antes.",
+  "s": "ud03-profesion/ud03-teoria#2"
+ },
+ "smart": {
+  "t": "SMART",
+  "d": "Forma de escribir objetivos: específicos, medibles, alcanzables, relevantes y con fecha.",
+  "s": "ud03-profesion/ud03-teoria#4"
+ },
+ "lineal": {
+  "t": "Modelo lineal",
+  "d": "Modelo económico de extraer, fabricar, usar y tirar.",
+  "s": "ud04-economia-circular/ud04-teoria#1"
+ },
+ "obsolescencia": {
+  "t": "Obsolescencia",
+  "d": "Pérdida de utilidad de un producto por avería, por falta de actualizaciones o porque parece viejo.",
+  "s": "ud04-economia-circular/ud04-teoria#1"
+ },
+ "circular": {
+  "t": "Economía circular",
+  "d": "Modelo que mantiene productos y materiales en uso el mayor tiempo posible y evita los residuos desde el diseño.",
+  "s": "ud04-economia-circular/ud04-teoria#2"
+ },
+ "acv": {
+  "t": "Análisis de ciclo de vida",
+  "d": "Método que suma los impactos de un producto desde las materias primas hasta el residuo.",
+  "s": "ud04-economia-circular/ud04-teoria#4"
+ },
+ "unidadfuncional": {
+  "t": "Unidad funcional",
+  "d": "El servicio que se compara, por ejemplo «un año de trabajo de oficina» o «mil peticiones».",
+  "s": "ud04-economia-circular/ud04-teoria#4"
+ },
+ "ecodiseno": {
+  "t": "Ecodiseño",
+  "d": "Tener en cuenta el entorno desde el diseño: que el producto dure, se repare y gaste poco.",
+  "s": "ud04-economia-circular/ud04-teoria#5"
+ },
+ "huella": {
+  "t": "Huella de carbono",
+  "d": "Suma de los gases de efecto invernadero que causa una actividad, un producto o una organización.",
+  "s": "ud05-actividad-sostenible/ud05-teoria#2"
+ },
+ "factor": {
+  "t": "Factor de emisión",
+  "d": "Cantidad de CO₂ equivalente por cada unidad consumida: por kWh, por litro o por kilómetro.",
+  "s": "ud05-actividad-sostenible/ud05-teoria#2"
+ },
+ "alcances": {
+  "t": "Alcances 1, 2 y 3",
+  "d": "1: lo que quema la organización. 2: la electricidad que compra. 3: el resto de su cadena, desde proveedores hasta clientela.",
+  "s": "ud05-actividad-sostenible/ud05-teoria#2"
+ },
+ "pue": {
+  "t": "PUE",
+  "d": "Energía total de una sala de servidores dividida entre la que consumen los equipos informáticos. El ideal es 1.",
+  "s": "ud05-actividad-sostenible/ud05-teoria#3"
+ },
+ "sci": {
+  "t": "SCI",
+  "d": "Intensidad de carbono del software: emisiones por unidad funcional, según la norma ISO/IEC 21031.",
+  "s": "ud05-actividad-sostenible/ud05-teoria#4"
+ },
+ "raee": {
+  "t": "RAEE",
+  "d": "Residuos de aparatos eléctricos y electrónicos. Solo los puede tratar un gestor autorizado.",
+  "s": "ud05-actividad-sostenible/ud05-teoria#5"
+ },
+ "borrado": {
+  "t": "Borrado seguro",
+  "d": "Eliminar los datos de un soporte de forma que no se puedan recuperar.",
+  "s": "ud05-actividad-sostenible/ud05-teoria#5"
+ },
+ "materialidad": {
+  "t": "Materialidad",
+  "d": "Decidir qué temas son lo bastante importantes para actuar e informar. La doble materialidad mira el impacto y el efecto en las cuentas.",
+  "s": "ud06-plan-sostenibilidad/ud06-teoria#3"
+ },
+ "indicador": {
+  "t": "Indicador",
+  "d": "Dato que permite comprobar un objetivo: lleva unidad, valor de partida, meta, fecha y fuente.",
+  "s": "ud06-plan-sostenibilidad/ud06-teoria#5"
+ },
+ "greenwashing": {
+  "t": "Greenwashing",
+  "d": "Lavado de imagen verde: aparentar o exagerar un compromiso ambiental.",
+  "s": "ud06-plan-sostenibilidad/ud06-teoria#6"
+ }
+}

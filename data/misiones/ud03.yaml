@@ -1,0 +1,47 @@
+quiz:
+- q: "¿Qué pregunta ayuda a elegir los ODS de tu profesión?"
+  o: ["¿Mi trabajo diario puede mejorarlo o empeorarlo?", "¿Cuál tiene el icono más bonito?", "¿Cuál es más barato?", "¿Cuál eligió otra empresa?"]
+  e: "Interesa el objetivo en el que tienes influencia."
+  ref: "1-los-ods-de-quien-trabaja-en-informática"
+- q: "Diseñar una web que funcione con teclado y lector de pantalla mejora sobre todo el…"
+  o: ["ODS 10, reducir las desigualdades", "ODS 14, vida submarina", "ODS 2, hambre cero", "ODS 6, agua limpia"]
+  e: "La accesibilidad evita que alguien se quede fuera."
+  ref: "1-los-ods-de-quien-trabaja-en-informática"
+- q: "Un riesgo tiene probabilidad 1 y efecto 2. ¿Qué haces?"
+  o: ["Vigilar", "Actuar ya", "Parar la empresa", "Comprar un seguro hoy"]
+  e: "1 × 2 = 2: está en la franja baja."
+  ref: "2-riesgos-y-oportunidades"
+- q: "¿Dónde se produce la mayor parte de la huella de un portátil?"
+  o: ["En la fabricación", "En la carga de la batería", "En el reciclado", "En la tienda"]
+  e: "Más del 75 %, según la Universidad de Michigan."
+  ref: "3-lo-que-sí-cambia-las-cosas"
+- q: "¿Qué acción ahorra más?"
+  o: ["Usar el portátil dos años más", "Borrar cien correos", "Poner un fondo negro", "Quitar la firma de los mensajes"]
+  e: "Reparte la fabricación entre más años."
+  ref: "3-lo-que-sí-cambia-las-cosas"
+- q: "¿Cuál es una acción SMART?"
+  o: ["Apagar solos los 26 puestos a las 20:00 desde el 1 de febrero", "Gastar menos", "Ser responsables", "Mejorar el planeta"]
+  e: "Dice qué, cuántos y cuándo."
+  ref: "4-de-la-intención-al-hábito"
+- q: "¿Cómo se consigue que un hábito se mantenga en la empresa?"
+  o: ["Automatizándolo y poniéndolo por defecto", "Con un cartel", "Con una multa", "Esperando"]
+  e: "Lo que se hace solo no depende de la memoria de nadie."
+  ref: "4-de-la-intención-al-hábito"
+parejas:
+- ["ODS 4", "Educación de calidad"]
+- ["ODS 7", "Energía asequible y limpia"]
+- ["ODS 8", "Trabajo decente"]
+- ["ODS 12", "Producción y consumo responsables"]
+- ["ODS 13", "Acción por el clima"]
+- ["ODS 16", "Instituciones sólidas"]
+caza:
+  titulo: "Tres consejos de este cartel no sirven"
+  lineas:
+  - ["CONSEJOS PARA UNA OFICINA SOSTENIBLE"]
+  - ["1. Repara antes de comprar"]
+  - ["2. Cambia de portátil cada dos años", "Es al revés: alargar su vida reparte la huella de fabricación."]
+  - ["3. Apaga el monitor en los descansos"]
+  - ["4. Deja encendido el servidor viejo por si acaso", "Un servidor olvidado consume las 24 horas de todos los días."]
+  - ["5. Mide antes y después de cada cambio"]
+  - ["6. Objetivo: ser más verdes algún día", "No es SMART: no dice qué, cuánto ni cuándo."]
+  - ["7. Comparte coche o usa el transporte público"]

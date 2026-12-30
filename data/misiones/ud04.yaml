@@ -1,0 +1,47 @@
+quiz:
+- q: "¿Cómo se resume el modelo lineal?"
+  o: ["Extraer, fabricar, usar y tirar", "Reducir, reutilizar y reciclar", "Medir, informar y mejorar", "Alquilar, reparar y devolver"]
+  e: "Va en una sola dirección y acaba en residuo."
+  ref: "1-el-modelo-actual-usar-y-tirar"
+- q: "¿Qué «R» va la última?"
+  o: ["Reciclar", "Reparar", "Reutilizar", "Reducir"]
+  e: "Reciclar destruye el producto y recupera solo parte del material."
+  ref: "21-las-r-por-orden"
+- q: "Tu móvil funciona, pero ya no recibe parches. ¿Qué obsolescencia es?"
+  o: ["De software", "Técnica", "Percibida", "Del enchufe"]
+  e: "La pieza que caduca es el sistema, no el aparato."
+  ref: "11-obsolescencia"
+- q: "¿Qué hay que comparar en un análisis de ciclo de vida?"
+  o: ["La misma unidad funcional", "Dos productos del mismo color", "Solo el precio", "Solo el transporte"]
+  e: "Por ejemplo, un año de trabajo de oficina."
+  ref: "4-el-ciclo-de-vida-de-un-producto"
+- q: "Un equipo emite 200 kg al fabricarse y 10 kg cada año de uso. Si dura 5 años, ¿cuánto es por año?"
+  o: ["50 kg", "210 kg", "42 kg", "15 kg"]
+  e: "200 / 5 + 10 = 50 kg."
+  ref: "41-un-ejemplo-con-números"
+- q: "¿Qué detalle mejora la reparación de un portátil?"
+  o: ["Tornillos en lugar de pegamento", "Memoria soldada", "Carcasa sellada", "Batería pegada"]
+  e: "Si se abre sin romperse, se puede arreglar."
+  ref: "5-ecodiseño-de-productos"
+- q: "Una página pesa 8 MB y 6 son de una foto. ¿Por dónde empiezas?"
+  o: ["Por la foto", "Por los comentarios del HTML", "Por el título", "Por el color del texto"]
+  e: "Empieza siempre por lo que más pesa."
+  ref: "6-ecodiseño-de-software"
+parejas:
+- ["Reutilizar", "Otra persona usa el mismo equipo"]
+- ["Reparar", "Cambiar la pieza que falla"]
+- ["Reacondicionar", "Revisar, limpiar y ampliar"]
+- ["Reciclar", "Volver a tener material"]
+- ["WebP", "Formato de imagen ligero"]
+- ["`loading=\"lazy\"`", "Carga la imagen cuando hace falta"]
+caza:
+  titulo: "Esta página tiene tres defectos de ecodiseño"
+  lineas:
+  - ["<html lang=\"es\">"]
+  - ["<title>Taller de reparación</title>"]
+  - ["<script src=\"todas-las-librerias.js\"></script>", "Carga código que no usa. Envía solo lo necesario."]
+  - ["<h1>Reparamos tu portátil</h1>"]
+  - ["<img src=\"foto.bmp\" width=\"640\" alt=\"Taller\">", "BMP no comprime. Usa WebP al tamaño en que se ve."]
+  - ["<p>Garantía de dos años</p>"]
+  - ["<video src=\"fondo.mp4\" autoplay loop></video>", "Un vídeo de fondo en bucle gasta datos y energía sin aportar información."]
+  - ["<a href=\"/precios/\">Ver precios</a>"]

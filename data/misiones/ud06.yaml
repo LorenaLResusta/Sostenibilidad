@@ -1,0 +1,47 @@
+quiz:
+- q: "¿Qué es un grupo de interés?"
+  o: ["Quien afecta a la empresa o se ve afectado por ella", "Quien compra acciones", "Un club de la plantilla", "La competencia"]
+  e: "Incluye a la plantilla, la clientela, el vecindario y muchos más."
+  ref: "2-grupos-de-interés"
+- q: "Un grupo tiene mucha influencia y mucho interés. ¿Qué haces?"
+  o: ["Colaborar de cerca", "Observar", "Informar una vez al año", "Nada"]
+  e: "Puede decidir y le importa: hay que contar con él."
+  ref: "2-grupos-de-interés"
+- q: "¿Qué dos miradas tiene la doble materialidad?"
+  o: ["Impacto hacia fuera y efecto en las cuentas", "Pasado y futuro", "Compras y ventas", "España y Europa"]
+  e: "Basta con que el tema sea alto en una."
+  ref: "3-temas-materiales"
+- q: "¿Qué le falta a «Reduciremos las emisiones un 40 %»?"
+  o: ["El año de partida, la fecha y qué alcances incluye", "Un dibujo", "Nada", "El nombre de la mascota"]
+  e: "Sin eso, nadie lo puede comprobar."
+  ref: "5-indicadores-que-se-puedan-comprobar"
+- q: "¿En qué apartado del módulo básico van la energía y las emisiones?"
+  o: ["B3", "B1", "B9", "B11"]
+  e: "Pide los MWh y las emisiones de alcance 1 y 2."
+  ref: "51-usa-un-estándar-conocido"
+- q: "¿Qué parte da más credibilidad a un informe?"
+  o: ["Contar lo que no ha salido bien", "Una portada verde", "Que no haya cifras", "Muchas fotos de bosques"]
+  e: "Un informe donde todo va bien no se lo cree nadie."
+  ref: "6-el-informe"
+- q: "«Caja 100 % reciclada», dice un aparato que no se puede reparar. ¿Qué señal es?"
+  o: ["La parte por el todo", "Dato con fuente", "Certificado externo", "Silencio verde"]
+  e: "Habla de la caja para no hablar del producto."
+  ref: "61-cómo-detectar-el-lavado-de-imagen"
+parejas:
+- ["Material", "Importante para actuar e informar"]
+- ["Absoluto", "Toneladas totales"]
+- ["Relativo", "Kilos por persona"]
+- ["B7", "Recursos, circularidad y residuos"]
+- ["Greenwashing", "Aparentar un compromiso que no existe"]
+- ["Silencio verde", "Callar los avances por miedo"]
+caza:
+  titulo: "Tres frases de este informe son lavado de imagen"
+  lineas:
+  - ["INFORME DE SOSTENIBILIDAD 2026"]
+  - ["Hemos hablado con la plantilla y con cinco clientes."]
+  - ["Nuestro alojamiento es ecológico y amigo del planeta.", "Palabras vagas, sin dato ni certificado."]
+  - ["Alcances 1 y 2: 16,9 t en 2026 frente a 18,76 t en 2025."]
+  - ["Somos neutros en carbono gracias a los árboles que pagamos.", "La compensación no permite decir que un producto o servicio es neutro."]
+  - ["No hemos cumplido el objetivo de formación: 14 horas de 16."]
+  - ["Reducimos los residuos un 30 %.", "¿Respecto a qué año y a qué total? Falta la comparación."]
+  - ["Datos revisados por una empresa externa."]

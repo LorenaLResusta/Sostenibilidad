@@ -1,0 +1,23 @@
+{{- /* Calculadora de la huella de un equipo: uso y fabricación. Uso: {{< huella >}} o {{< huella vatios="30" fabricacion="215" vida="6" >}} */ -}}
+{{- $id := printf "sos-huella-%d" .Ordinal -}}
+<div class="par-calc sos-calc" id="{{ $id }}">
+  <div class="par-calc-in">
+    <label>Potencia media (W) <input type="number" data-k="w" min="0" step="any" value="{{ .Get "vatios" | default "30" }}"></label>
+    <label>Horas al día <input type="number" data-k="h" min="0" max="24" step="any" value="{{ .Get "horas" | default "8" }}"></label>
+    <label>Días al año <input type="number" data-k="d" min="0" max="366" step="any" value="{{ .Get "dias" | default "215" }}"></label>
+    <label>Fabricación (kg CO₂e) <input type="number" data-k="m" min="0" step="any" value="{{ .Get "fabricacion" | default "215" }}"></label>
+    <label>Años de vida útil <input type="number" data-k="v" min="1" max="30" step="any" value="{{ .Get "vida" | default "4" }}"></label>
+    <label>Factor de la electricidad (kg CO₂e/kWh) <input type="number" data-k="f" min="0" step="any" value="{{ .Get "factor" | default "0.258" }}"></label>
+  </div>
+  <table class="par-calc-out" aria-live="polite"><tbody></tbody></table>
+</div>
+<script>
+(function(){var w=document.getElementById("{{ $id }}");if(!w)return;var tb=w.querySelector("tbody"),ins=[].slice.call(w.querySelectorAll("input"));
+function n(x,d){return x.toLocaleString("es-ES",{maximumFractionDigits:d})}
+function calc(){var v={},mal=false;ins.forEach(function(i){var x=parseFloat(i.value);if(!i.checkValidity()||isNaN(x)){mal=true;i.setAttribute("aria-invalid","true")}else i.removeAttribute("aria-invalid");v[i.dataset.k]=x});
+if(mal){tb.innerHTML='<tr><td colspan="2">Revisa los datos marcados</td></tr>';return}
+var kwh=v.w*v.h*v.d/1000,uso=kwh*v.f,fab=v.m/v.v,t=uso+fab;
+var f=[["Consumo al año",n(kwh,1)+" kWh"],["Emisiones por el uso",n(uso,1)+" kg CO₂e al año"],["Emisiones por la fabricación",n(fab,1)+" kg CO₂e por año de vida"],["Total",n(t,1)+" kg CO₂e al año"],["Parte de la fabricación",(t?n(100*fab/t,0):0)+" %"]];
+tb.innerHTML=f.map(function(r){return"<tr><th>"+r[0]+"</th><td><strong>"+r[1]+"</strong></td></tr>"}).join("")}
+ins.forEach(function(i){i.addEventListener("input",calc)});calc()})();
+</script>

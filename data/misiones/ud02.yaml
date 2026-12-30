@@ -1,0 +1,47 @@
+quiz:
+- q: "¿Cuál de estos límites planetarios NO se ha superado?"
+  o: ["La capa de ozono", "El cambio climático", "El agua dulce", "La acidificación del océano"]
+  e: "Se recupera gracias al Protocolo de Montreal."
+  ref: "1-los-retos-ambientales"
+- q: "¿Para qué sirve el CO₂ equivalente?"
+  o: ["Para sumar gases distintos en una sola unidad", "Para medir el ruido", "Para calcular el precio de la luz", "Para saber cuánto pesa un equipo"]
+  e: "Cada gas se convierte según cuánto calienta."
+  ref: "11-el-cambio-climático-en-cuatro-ideas"
+- q: "Un trámite solo se puede hacer por Internet. ¿Qué reto social agrava?"
+  o: ["La brecha digital", "La acidificación", "La obsolescencia", "El efecto rebote"]
+  e: "Deja fuera a quien no tiene equipo, conexión o formación."
+  ref: "2-los-retos-sociales"
+- q: "Los servidores gastan la mitad, pero ahora tenemos el triple. ¿Qué ha pasado con el consumo total?"
+  o: ["Ha subido un 50 %", "Ha bajado a la mitad", "Es el mismo", "Ha bajado un tercio"]
+  e: "0,5 × 3 = 1,5. Es un ejemplo de efecto rebote."
+  ref: "31-el-efecto-rebote"
+- q: "¿Cuál es la cadena completa de un impacto?"
+  o: ["Actividad, aspecto, impacto y a quién afecta", "Causa, multa y pago", "Compra, uso y venta", "Medida, informe y sello"]
+  e: "Termina siempre en personas o en un sector."
+  ref: "4-del-impacto-a-las-personas"
+- q: "¿Qué medida va la última?"
+  o: ["Compensar", "Evitar", "Reducir", "Sustituir"]
+  e: "Se compensa lo que queda después de todo lo demás."
+  ref: "5-medidas-primero-evitar"
+- q: "Una cooperativa dona portátiles revisados a una asociación que da cursos. ¿Qué es?"
+  o: ["Una alianza con una entidad social", "Un efecto rebote", "Una compensación de carbono", "Un residuo electrónico"]
+  e: "Cada parte pone algo que la otra no tiene."
+  ref: "6-alianzas-nadie-puede-solo"
+parejas:
+- ["Mitigar", "Emitir menos"]
+- ["Adaptarse", "Prepararse para las consecuencias"]
+- ["Evitar", "No comprar lo que no hace falta"]
+- ["Reducir", "Juntar tres servidores en uno"]
+- ["Sustituir", "Contratar electricidad renovable"]
+- ["Compensar", "Pagar un proyecto que absorbe CO₂"]
+caza:
+  titulo: "Encuentra tres errores en este plan"
+  lineas:
+  - ["Reto: residuos electrónicos del taller"]
+  - ["Dato: en 2022 el mundo generó 62 millones de toneladas"]
+  - ["Dato: se recicla con registro casi el 80 %", "Fue el 22,3 %. La mayor parte se pierde sin control."]
+  - ["Impacto: metales pesados en el suelo y en el agua"]
+  - ["Afecta a: nadie, porque ocurre en otro país", "Afecta a quienes desmontan los equipos sin protección, vivan donde vivan."]
+  - ["Medida 1: compensar plantando árboles", "Compensar va al final. Lo primero es evitar y reducir."]
+  - ["Medida 2: reparar antes de sustituir"]
+  - ["Responsable: jefatura de taller · Fecha: 30 de junio"]
